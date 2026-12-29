@@ -9,3 +9,7 @@
 - Lập trình web với PHP và Laravel
 - Đọc sách công nghệ
 - Chơi bóng đá cuối tuần
+
+## Thông tin liên hệ
+
+- Email: ngoducthinh2005@gmail.com
